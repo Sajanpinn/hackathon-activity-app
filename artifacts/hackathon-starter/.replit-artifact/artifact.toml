@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Hackathon Starter"
+description = "A lightweight hackathon web app starter with a landing screen, a main-feature area, and responsive navigation, ready to customize around an idea."
+version = "1.0.0"
+id = "artifacts/hackathon-starter"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21881
+
+[services.development]
+run = "pnpm --filter @workspace/hackathon-starter run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/hackathon-starter", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/hackathon-starter/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21881"
+BASE_PATH = "/"

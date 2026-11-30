@@ -1,0 +1,192 @@
+Brainstorm
+What the customer need is and who the customer is
+Status: Draft for team review
+Initial audience: University of Michigan students
+Product concept: A campus-only app for organizing and joining same-day activities, starting with pickup sports and small-group food plans.
+
+Create your PRD
+Problem statement
+Students may want to do something with others today but struggle to find people, coordinate in a busy group chat, and know whether enough people will show up. The group discussed both meeting new people through open activities and making plans with existing friends. It also flagged safety concerns for public gatherings and the risk that someone arrives to find nobody else there.
+Product hypothesis: A focused, same-day activity feed with clear attendance responses will make casual plans easier to organize than a general-purpose group chat. Focus on the same day thing it should be 
+
+
+Target user (more niche = better)
+3. Target users and first use cases
+Primary users: UMich students with (verified campus emails) who want to initiate or join an activity on the same day.
+Use case
+Example
+Suggested MVP treatment
+Pickup sports
+“Basketball at 5:30—needs at least five people.”
+Primary public activity flow; test minimum attendance and optional skill level.
+Food with friends
+“Heading to dinner in an hour—who’s in?”
+Primary private activity flow; test lightweight invitations.
+Other hangouts
+“My plans fell through—anyone up for coffee?”
+Permit as a general category, but do not build specialized features yet.
+
+
+
+Product overview
+User flows
+Functional reqs
+Data reqs
+Success metrics
+Assumptions
+Open questions
+Mvp scope
+Tech stack
+Iterate PRD
+Ask for a plan
+Agents work best with a plan. Ask it to make plan to build app based on PRD (keep it simple)
+Build in steps	
+Asks for approval before next steps, preview allows you to check work
+Test a lot
+Give code to other models
+
+
+
+
+
+
+
+Area
+Requirement
+Acceptance criteria
+Access
+Require UMich email verification to create or join activities.
+Unverified users cannot RSVP (yes/maybe/no) or post.
+Activity creation
+Support title/activity, category, start time, location, and public/private audience.
+A host can publish a complete activity happening today.
+Same-day rule
+Limit MVP activities to the current local day.
+The interface prevents selecting a later date and removes expired activities from the active feed.
+Private invitations
+Let a host share an activity with a defined friend group or invited users.
+Only intended participants can view and respond to a private activity.
+Public discovery
+Show eligible public activities in a browsable feed.
+A user can find an activity without being directly invited.
+RSVP
+
+
+
+
+Activity details
+Display time, location, host, audience, attendance count, and status.
+A participant can decide whether to join from the details screen.
+Cancellation
+Let the host cancel and clearly mark the activity as canceled.
+People who said Going see the changed status.
+
+P1 — Test soon after the basic flow works
+Area
+Requirement
+Reason to test
+Minimum turnout
+The host may set a minimum number of attendees; show Pending until it is reached.
+Addresses uncertainty about whether enough people will show up.
+Interests
+Users choose categories or communities to filter the public feed.
+Helps prevent a large, irrelevant campus-wide feed.
+Sports skill level
+The host may label a game beginner, intermediate, or advanced.
+Helps participants judge whether a game fits.
+Notifications
+Notify invited users and, if opted in, users interested in a public activity.
+Supports timely discovery without requiring constant app checks.
+Attendance check
+Ask participants whether they actually attended.
+Measures the gap between RSVPs and turnout.
+
+P2 — Defer pending evidence
+Availability polling and “best time to meet” optimization.
+Detailed age, class, or school-based filters.
+Dedicated club tools and monetization.
+Recommendations beyond selected interests.
+Expansion to other campuses.
+Communities, skill levels, a minimum-attendee threshold, interest-based notifications, and additional filters were all discussed as possibilities; this prioritization is a proposed product plan, not a record of decisions made in the meeting.
+6. Safety, privacy, and trust requirements
+Public activities create risks that a UMich email check alone does not resolve. Safety was explicitly raised as an open problem in the discussion.
+Audience controls: Make Public versus Private unmistakable before posting. Default to Private until the team tests whether users understand the distinction.
+Limited disclosure: Show private activity details only to invited users. Decide what location detail appears in a public feed versus after RSVP.
+User controls: Provide a way to leave an activity, block a user, and report an activity or account before a broad public launch.
+Identity: Verify campus affiliation, but do not describe that as proof of age, identity, or safety.
+Profile photos: Treat photos as optional until their trust benefit and privacy implications are tested.
+Moderation: Define who reviews reports and how canceled or unsafe activities are handled before expanding beyond a small pilot.
+7. Success measures
+Measure whether the app produces real gatherings, not just posts.
+Metric
+Definition
+What it tests
+Creation rate
+Share of activated users who post an activity
+Is hosting easy and appealing?
+Response rate
+Share of viewed activities receiving an RSVP
+Are activities relevant and clear?
+Turnout rate
+Share of “Going” respondents who report attending
+Can students rely on the attendance signal?
+Successful activity rate
+Share of activities that occur and meet the host’s minimum, if set
+Does coordination work?
+Time to first response
+Time between posting and first RSVP
+Does the product work for same-day plans?
+Repeat use
+Users who join or create another activity within four weeks
+Is the value recurring?
+Safety signals
+Reports, blocks, and concerning pilot feedback
+Is public discovery viable?
+
+Pilot decision criterion: Before setting numerical targets, run a small UMich test and establish a baseline for response, turnout, and repeat use.
+8. Key open questions
+Start with sports, food, or both? Sports may benefit more from public discovery and minimum turnout; food may be more natural in private groups.
+What does “same-day” mean operationally? Can a late-night activity extend past midnight?
+What counts as confirmation? Does reaching a minimum automatically mark an activity as on, or must the host confirm it?
+How should public discovery be scoped? Interest categories may help, but the team needs to learn whether users prefer a broader feed.
+How will friends be invited? In-app selection, shareable links, and contacts have different implementation and privacy costs.
+What safety controls are essential before public testing?
+Does RSVP predict attendance? If not, what additional commitment signal would help?
+9. Recommended build and validation plan
+Phase 1 — Clickable demo: Build the create → discover/invite → RSVP → activity-status flow for one sports scenario and one private food scenario. Test whether students understand Public versus Private and whether the information shown is enough to commit.
+Phase 2 — Small UMich pilot: Release to a limited group. Track responses and actual attendance; interview hosts about no-shows, feed relevance, and any safety concerns.
+Phase 3 — Prioritize from evidence: Add minimum-turnout confirmation, interest filtering, or notifications according to the pilot’s biggest failure point. Only then revisit scheduling and additional communities.
+The team began setting up a shared workspace and discussed building a stripped-down demo. No owner, delivery date, or finalized MVP scope was recorded.
+
+
+
+
+
+
+
+
+
+
+
+
+
+I am making an app using replit. heres info.
+an app to help students at college towns do spontaneous events with others. It would work as when you join the app, its primarily offering physical or sport activities (gym, basketball, run, tennis, more) and food events (have a list of restaurants nearby of all cusines) or social events (like goign out to bars, clubs, hanging out, poker, escape rooms, lazertag, or other common social activities
+the goal is for people the day of to create an event that day towards a specific location or thing. for example, I can be create a private community (for group of friends for example), and if i wanted to say "going to no thai rn or in 50 mins" people could interact to let me know they down or they'd join. I could say "basketball today at 6" people can lmk if they wanna come.
+for public communities, we could have for example the IM. IM Basketball novice group, IM basketball intermediate, IM Basketball Advanced, and have people say going here at here, need one or two to join. There can be status of the locations as full or not full. These could also be in other locations, like for example outdoor sports courts could have statuses.
+private communities can be tailored to everything as someone can push for food, open ended to all events. Public communities are specific to an interest, like this sport thing or that.
+
+UI WISE:
+
+You sign in and verify your email, so we would send Umich email something and you hit the link or do code to verify. 
+
+
+Large bold heading for events with smaller text providing concise event details and stats underneath (large heading for name of event, details are location, time (maybe put this with heading bc its important info not sure yet). Can also see rsvp stats (x/y are going, or x% have responded), then click in to actual event for further details (full location, time, any other details as well as person by person breakdown of attendance, see each person in group and their status)
+
+You log on and create your account. You can explore, seeing public communities of different interests. You can request to create a public community if there isn't anything.
+
+You can create private communities. You get it.
+
+
+We can give people a flake rating, just so people know if you flake. other people can rate u. not too strict.
+

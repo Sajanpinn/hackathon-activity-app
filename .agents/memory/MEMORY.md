@@ -1,0 +1,1 @@
+- [Campus activity app scope](campus-activity-app.md) — UMich same-day plans, joined-circle filtering, private-first feeds, and the No RSVP tab.

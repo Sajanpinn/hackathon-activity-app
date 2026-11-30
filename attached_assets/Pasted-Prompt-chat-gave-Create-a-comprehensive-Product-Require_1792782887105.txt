@@ -1,0 +1,79 @@
+Prompt chat gave:
+
+
+
+Create a comprehensive Product Requirements Document (PRD) for a mobile-first web app I'm building on Replit.
+App Concept
+The app helps college students spontaneously organize and join activities with others, primarily on the same day. The core idea is "I'm doing something soon. Who's down?"
+Students can create events for physical activities (basketball, gym, tennis, running), food (restaurants, dining halls), and social activities (bars, clubs, poker, hanging out, etc.).
+The app will initially launch at the University of Michigan, with the ability to expand to other universities.
+Core Features
+1. Authentication and Profiles
+Sign up and log in using a university email (@umich.edu).
+Email verification through a link or code.
+Profiles with name, photo, and interests.
+2. Communities
+Two types of communities:
+Private communities: Created by users for friend groups, clubs, or other personal networks. Members join through invite links. Members can create and RSVP to events.
+Public communities: Organized around specific interests, such as Intermediate Basketball, Tennis, Running, or Food. Students can discover and join these communities. Users can request the creation of new public communities.
+3. Event Creation
+Members can quickly create events within their communities.
+Each event includes a title, activity category, location, start time, optional description, and optional attendance capacity.
+Emphasize spontaneous, same-day activities while allowing future scheduling.
+Event creation should be extremely fast, ideally taking less than 30 seconds.
+Hosts can edit or cancel events.
+4. Event Feed and Discovery
+The home screen prominently displays upcoming events from joined communities.
+Events appear as clean, modern cards with large bold titles and smaller supporting details.
+Display event time, location, community, and RSVP attendance numbers.
+Users can RSVP directly from event cards.
+Users can explore public communities by category and search for activities.
+5. RSVP and Attendance
+Three RSVP choices: Going, Maybe, Can't Go.
+Display the number of confirmed attendees, optional capacity, and individual attendance breakdowns.
+Private communities can also show who hasn't responded.
+Event detail pages show the complete information and attendee list.
+6. Notifications
+Notify users about new events in selected communities.
+Send alerts about event updates, cancellations, and approaching start times.
+Allow users to customize notification preferences.
+7. Basic Community Management
+Community creators become admins.
+Admins can manage membership and community settings.
+Users can report inappropriate content or behavior.
+UI/UX Direction
+Create a modern, minimalist, mobile-first interface that feels intuitive for college students.
+Prioritize:
+Large, bold event headings.
+Clear emphasis on event start time.
+Simple event cards with concise details.
+One-tap RSVP buttons.
+Fast navigation and minimal clutter.
+A bottom navigation bar with Home, Explore, Create, Communities, and Profile.
+A streamlined event creation flow.
+The product should feel like a combination of a social coordination tool and a live activity feed, rather than a traditional formal event-planning platform.
+Features to Exclude From the Initial MVP
+Do not prioritize:
+Court or venue occupancy tracking.
+Flake ratings or reputation scores.
+Advanced recommendation algorithms.
+Complex social networking features.
+Sophisticated restaurant integrations.
+Payments or monetization.
+Your Task
+Create a structured, implementation-ready PRD before writing any code.
+Include:
+Product overview, target users, and core value proposition.
+MVP feature requirements and priorities.
+User journeys for signup, discovering communities, creating events, and RSVPing.
+Detailed breakdown of all main screens and their functionality.
+Recommended database structure and relationships.
+Authentication, privacy, and community access rules.
+Suggested technology stack optimized for Replit.
+Logical development phases and implementation roadmap.
+Key assumptions, potential problems, and recommended solutions.
+Clear acceptance criteria for the MVP.
+Keep the scope realistic for an initial launch while building a foundation that can scale to additional universities.
+Important: Do not start coding yet. First, produce the complete PRD for my review.
+
+U can use a similar style to superdayreps if needed for theme.
